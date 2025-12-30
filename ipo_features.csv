@@ -1,0 +1,120 @@
+ipo_id,company_name,year,industry,revenue_fy2023,revenue_fy2024,revenue_fy2025,revenue_cagr,pat_fy2025,cfo_fy2025,cfo_to_pat,debt_fy2025,equity_fy2025,debt_to_equity,risk_count,regulatory_risk_count,litigation_risk_flag,concentration_flag,fresh_issue_amount,ofs_amount,total_offer_size,ofs_pct,capex_amount,capex_pct,debt_repayment_amount,debt_repayment_pct
+"Apr_15,_2024_Vodafone_Idea_Limited-_RHP_2024","Apr 15, 2024 Vodafone Idea Limited- RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Apr_23,_2025_Ather_Energy_Limited_RHP_2025","Apr 23, 2025 Ather Energy Limited RHP",2025,Pharmaceutical,17538.0,12304.0,15789.0,-0.0512,,,,11216.0,5459.0,2.0546,0.0,133.0,1,0,26260.0,200000.0,226260.0,88.39,154.0,0.07,2000.0,0.88
+"Aug_02,_2025_JSW_Cement_Limited_RHP_2025","Aug 02, 2025 JSW Cement Limited RHP",2025,,,,,,,,,,,,,,0,0,10.0,10.0,20.0,50.0,10.0,50.0,10.0,50.0
+"Aug_04,_2023_TVS_Supply_Chain_Solutions_Limited_RHP_2023","Aug 04, 2023 TVS Supply Chain Solutions Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Aug_06,_2025_Bluestone_Jewellery_and_Lifestyle_Limited_RHP_2025","Aug 06, 2025 Bluestone Jewellery and Lifestyle Limited RHP",2025,Pharmaceutical,7707.26,12658.39,17700.02,0.5154,,5313.35,,7286.18,,,0.0,117.0,1,0,8200.0,1.0,8201.0,0.01,,0.0,20.0,0.24
+"Aug_06,_2025_Shreeji_Shipping_Global_Limited_Limited_RHP_2025","Aug 06, 2025 Shreeji Shipping Global Limited Limited RHP",2025,Pharmaceutical,8269.97,7310.03,6076.13,-0.1428,56.0,,,2564.7200000000003,,,0.0,142.0,1,0,10.0,0.2,10.2,1.96,99.0,970.59,230.0,2254.9
+"Aug_07,_2024_Saraswati_Saree_Depot_Limited_RHP_2024","Aug 07, 2024 Saraswati Saree Depot Limited RHP",2024,Pharmaceutical,5495.76,6018.91,6109.04,0.0543,,,,434.89,,,0.0,121.0,1,0,10.0,10.0,20.0,50.0,,0.0,381.0,1905.0
+"Aug_08,_2023_Pyramid_Technoplast_Limited_RHP_2023","Aug 08, 2023 Pyramid Technoplast Limited RHP",2023,Pharmaceutical,,,,,,,,,,,,,0,0,200000.0,200000.0,400000.0,50.0,4021.43,1.01,9327.09,2.33
+"Aug_08,_2025_Patel_Retail_Limited_RHP_2025","Aug 08, 2025 Patel Retail Limited RHP",2025,Pharmaceutical,502.0,1113.45,1518.82,0.7394,1518.82,,,,,,0.0,170.0,1,0,10.0,10.0,20.0,50.0,,0.0,,0.0
+"Aug_09,_2024_Brainbees_Solutions_Limited_RHP_2024","Aug 09, 2024 Brainbees Solutions Limited RHP",2024,,24012.88,56325.39,64808.56,0.6428,,,,,,,0.0,145.0,1,0,598.0,2.0,600.0,0.33,939.0,156.5,20.0,3.33
+"Aug_14,_2023_Aeroflex_Industries_Ltd_RHP_2023","Aug 14, 2023 Aeroflex Industries Ltd RHP",2023,Pharmaceutical,,,,,,,,,,,0.0,138.0,1,0,102.0,102.0,204.0,50.0,,0.0,,0.0
+"Aug_19,_2025_Vikran_Engineering_Limited_RHP_2025","Aug 19, 2025 Vikran Engineering Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Aug_20,_2024_Ecos_India_Mobility_and_Hospitality_Limited_RHP_2024","Aug 20, 2024 Ecos India Mobility and Hospitality Limited RHP",2024,Pharmaceutical,1473.44,4226.76,5544.11,0.9398,10.42,,,217.17999999999998,4.92,44.1423,0.0,115.0,1,0,106.0,100.0,206.0,48.54,,0.0,106.0,51.46
+"Aug_20,_2025_Mangal_Electrical_Industries_Limited_RHP_2025","Aug 20, 2025 Mangal Electrical Industries Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Aug_21,_2023_Vishnu_Prakash_R_Punglia_Limited_RHP_2023","Aug 21, 2023 Vishnu Prakash R Punglia Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Aug_22,_2025_Anlon_Healthcare_Limited_RHP_2025","Aug 22, 2025 Anlon Healthcare Limited RHP",2025,Pharmaceutical,11287.74,6658.37,12028.66,0.0323,,,,5834.74,,,0.0,139.0,1,0,10.0,,10.0,0.0,3071.95,30719.5,3071.95,30719.5
+"Aug_26,_2024_Premier_Energies_Limited_RHP_2024","Aug 26, 2024 Premier Energies Limited RHP",2024,Pharmaceutical,31437.93,6110.23,16573.67,-0.2739,,,,,4562.21,,0.0,114.0,1,0,12914.0,12914.0,25828.0,50.0,696.54,2.7,14.0,0.05
+"Aug_28,_2024_Gala_Precision_Engineering_Ltd_RHP_2024","Aug 28, 2024 Gala Precision Engineering Ltd RHP",2024,Pharmaceutical,1452.77,1654.65,2025.45,0.1808,,,,550.28,,,0.0,116.0,1,0,10.0,10.0,20.0,50.0,13.0,65.0,2024.0,10120.0
+"Aug_29,_2023_Ratnaveer_Precision_Engineering_Limited_RHP_2023","Aug 29, 2023 Ratnaveer Precision Engineering Limited RHP",2023,Pharmaceutical,3596.63,4269.38,4797.48,0.1549,,48.96,,2299.89,,,0.0,135.0,1,0,10.0,10.0,20.0,50.0,,0.0,164.0,820.0
+"Aug_31,_2023_Jupiter_Lifeline_Hospitals_Limited_RHP_2023","Aug 31, 2023 Jupiter Lifeline Hospitals Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Aug_31,_2024_Shree_Tirupati_Balajee_Agro_Trading_Company_Limited_RHP_2024","Aug 31, 2024 Shree Tirupati Balajee Agro Trading Company Limited RHP",2024,Pharmaceutical,26.0,25.0,24.0,-0.0392,,663.28,,,,,0.0,144.0,1,0,100.0,10.0,110.0,9.09,24533.37,22303.06,24533.37,22303.06
+"Dec_03,_2025_CORONA_Remedies_Limited_RHP_2025","Dec 03, 2025 CORONA Remedies Limited RHP",2025,Pharmaceutical,10144.74,11964.15,3465.42,-0.4155,1494.34,1904.96,1.2748,1066.48,6063.43,0.1759,0.0,122.0,1,0,2025.0,10.0,2035.0,0.49,,0.0,104.61,5.14
+"Dec_04,_2023_DOMS_Industries_Limited_RHP_2023","Dec 04, 2023 DOMS Industries Limited RHP",2023,,,,,,,,,,,,,,0,0,3500.0,8500.0,12000.0,70.83,50.0,0.42,50.0,0.42
+"Dec_06,_2024_Inventurus_Knowledge_Solutions_Limited-_RHP_2024","Dec 06, 2024 Inventurus Knowledge Solutions Limited- RHP",2024,,18179.28,6308.71,12828.76,-0.16,,,,8286.3,8818.98,0.9396,0.0,183.0,1,0,1329.0,100.0,1429.0,7.0,1329.0,93.0,14.0,0.98
+"Dec_06,_2024_One_Mobikwik_Systems_Limited_-_2024","Dec 06, 2024 One Mobikwik Systems Limited -",2024,Technology,19.8,17.6,12.92,-0.1922,,936.78,,2063.36,,,0.0,46.0,1,0,200000.0,5720.0,205720.0,2.78,1500.0,0.73,31.24,0.02
+"Dec_08,_2023_India_Shelter_Finance_Corporation_Limited_RHP_2023","Dec 08, 2023 India Shelter Finance Corporation Limited RHP",2023,Pharmaceutical,5029.46,2306.9,3200.06,-0.2023,,,,,11420.09,,0.0,120.0,1,0,12000.0,12000.0,24000.0,50.0,4.0,0.02,216.0,0.9
+"Dec_08,_2023_Motisons_Jewellers_Limited_RHP_2023","Dec 08, 2023 Motisons Jewellers Limited RHP",2023,Technology,2021.0,2022.0,2023.0,0.0005,,1.56,,,,,0.0,2.0,0,0,10.0,,10.0,0.0,5800.0,58000.0,5800.0,58000.0
+"Dec_08,_2023_Suraj_Estate_Developers_Limited_RHP_2023","Dec 08, 2023 Suraj Estate Developers Limited RHP",2023,Technology,,,,,,,,,,,,,0,0,10.0,4000.0,4010.0,99.75,,0.0,4058.0,101.2
+"Dec_12,_2023_Happy_Forgings_Limited_RHP_2023","Dec 12, 2023 Happy Forgings Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Dec_13,_2023_Credo_Brands_Marketing_Limited_RHP_2023","Dec 13, 2023 Credo Brands Marketing Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Dec_13,_2023_Inox_India_Limited_RHP_2023","Dec 13, 2023 Inox India Limited RHP",2023,,,,,,,,,,,,,,0,0,,0.2,0.2,100.0,221.0,110500.0,10.0,5000.0
+"Dec_13,_2023_RBZ_Jewellers_Limited_RHP_2023","Dec 13, 2023 RBZ Jewellers Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Dec_13,_2024_Mamata_Machinery_Limited_RHP_2024","Dec 13, 2024 Mamata Machinery Limited RHP",2024,Pharmaceutical,2008.65,2366.11,276.2,-0.6292,361.25,798.7,2.2109,43.43,1296.48,0.0335,0.0,119.0,1,0,100.0,10.0,110.0,9.09,,0.0,,0.0
+"Dec_14,_2023_Innova_Captab_Limited_RHP_2023","Dec 14, 2023 Innova Captab Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Dec_16,_2024_Concord_Enviro_Systems_Limited_RHP_2024","Dec 16, 2024 Concord Enviro Systems Limited RHP",2024,,3432.19,4968.59,2061.71,-0.225,2024.0,2024.0,1.0,1675.33,,,0.0,168.0,1,0,100.0,100.0,200.0,50.0,0.2,0.1,4058.0,2029.0
+"Dec_16,_2024_Senores_Pharmaceuticals_Limited_RHP_2024","Dec 16, 2024 Senores Pharmaceuticals Limited RHP",2024,,,,,,,,,,,,,,0,0,10.0,10.0,20.0,50.0,,0.0,,0.0
+"Dec_17,_2024_Carraro_India_Limited_RHP_2024","Dec 17, 2024 Carraro India Limited RHP",2024,,,,,,,,,,,,0.0,94.0,1,0,79.0,10.0,89.0,11.24,27.0,30.34,33.0,37.08
+"Dec_17,_2024_Unimech_Aerospace_and_Manufacturing_Limited_RHP_2024","Dec 17, 2024 Unimech Aerospace and Manufacturing Limited RHP",2024,Pharmaceutical,941.66,2087.75,1206.56,0.132,581.34,236.33,0.4065,747.1400000000001,1085.95,0.688,0.0,137.0,1,0,100.0,100.0,200.0,50.0,2500.0,1250.0,363.66,181.83
+"Dec_18,_2024_DAM_Capital_Advisors_Limited_RHP_2024","Dec 18, 2024 DAM Capital Advisors Limited RHP",2024,Pharmaceutical,16.35,34.52,62.07,0.9484,,187.38,,,,,0.0,101.0,1,0,2.0,331.0,333.0,99.4,,0.0,20.0,6.01
+"Dec_23,_2024_Indo_Farm_Equipment_Limited_RHP_2024","Dec 23, 2024 Indo Farm Equipment Limited RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Dec_30,_2024_Quadrant_Future_Tek_Limited_RHP_2024","Dec 30, 2024 Quadrant Future Tek Limited RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Feb_02,_2024_Apeejay_Surrendra_Park_Hotels_Limited_RHP_2024","Feb 02, 2024 Apeejay Surrendra Park Hotels Limited RHP",2024,,,,,,,,,,,,,,0,0,1.0,1.0,2.0,50.0,,0.0,,0.0
+"Feb_06,_2025_Quality_Power_Electrical_Equipments_Limited_RHP_2025","Feb 06, 2025 Quality Power Electrical Equipments Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Feb_07,_2024_Entero_Healthcare_Solutions_Limited_RHP_2024","Feb 07, 2024 Entero Healthcare Solutions Limited RHP",2024,Pharmaceutical,33002.07,15839.68,18955.01,-0.2421,,,,4886.76,5946.69,0.8218,0.0,130.0,1,0,10.0,10.0,20.0,50.0,50.0,250.0,5074.24,25371.2
+"Feb_07,_2024_Vibhor_Steel_Tubes_Limited_RHP_2024","Feb 07, 2024 Vibhor Steel Tubes Limited RHP",2024,Pharmaceutical,,,,,,,,,,,0.0,3.0,0,0,,,,,,,,
+"Feb_14,_2024_Juniper_Hotels_Limited_RHP_2024","Feb 14, 2024 Juniper Hotels Limited RHP",2024,Pharmaceutical,6668.54,2942.93,3361.12,-0.2901,4.18,2023.0,483.9713,22527.47,3390.9,6.6435,0.0,142.0,1,0,,18000.0,18000.0,100.0,540.2,3.0,221.0,1.23
+"Feb_20,_2024_GPT_Healthcare_Limited_RHP_2024","Feb 20, 2024 GPT Healthcare Limited RHP",2024,Pharmaceutical,3610.37,1719.67,2041.76,-0.248,,,,555.74,1591.86,0.3491,0.0,176.0,1,0,10.0,10.0,20.0,50.0,10.0,50.0,4058.0,20290.0
+"Feb_21,_2024_Platinum_Industries_Limited_RHP_2024","Feb 21, 2024 Platinum Industries Limited RHP",2024,Pharmaceutical,1881.56,2314.81,1228.21,-0.1921,,43.2,,114.58,715.59,0.1601,0.0,145.0,1,0,,,,,,,,
+"Jan_07,_2025_Laxmi_Dental_Limited_RHP_2025","Jan 07, 2025 Laxmi Dental Limited RHP",2025,Pharmaceutical,1616.31,1935.55,1167.8,-0.15,8.63,,,409.06,0.94,435.1702,0.0,169.0,1,0,535.0,535.0,1070.0,50.0,515.54,48.18,515.54,48.18
+"Jan_09,_2024_Medi_Assist_Healthcare_Services_Limited_RHP_2024","Jan 09, 2024 Medi Assist Healthcare Services Limited RHP",2024,,648.35,996.95,696.92,0.0368,163.77,644.76,3.937,,3709.33,,0.0,143.0,1,0,57000.0,5.0,57005.0,0.01,2021.0,3.55,10.0,0.02
+"Jan_13,_2025_Stallion_India_Fluorochemicals_Limited-_RHP_2025","Jan 13, 2025 Stallion India Fluorochemicals Limited- RHP",2025,Pharmaceutical,22550.44,23323.58,14073.15,-0.21,,74.81,,8104.75,11796.39,0.6871,0.0,95.0,1,0,10.0,10.0,20.0,50.0,,0.0,,0.0
+"Jan_16,_2024_Nova_Agritech_Limited_RHP_2024","Jan 16, 2024 Nova Agritech Limited RHP",2024,,16057.74,18556.77,21055.54,0.1451,2837672.0,,,6850.43,6387.97,1.0724,0.0,153.0,1,0,1420.11,100.0,1520.11,6.58,10.0,0.66,1385.0,91.11
+"Jan_17,_2024_EPACK_Durable_Limited_RHP_2024","Jan 17, 2024 EPACK Durable Limited RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jan_17,_2025_Denta_Water_and_Infra_Solutions_Limited_RHP_2025","Jan 17, 2025 Denta Water and Infra Solutions Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jan_24,_2024_BLS_E-Services_Limited_RHP_2024","Jan 24, 2024 BLS E-Services Limited RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jan_31,_2024_Rashi_Peripherals_Limited_RHP_2024","Jan 31, 2024 Rashi Peripherals Limited RHP",2024,Pharmaceutical,94542.79,50239.36,54685.1,-0.2395,,,,13952.039999999999,,,0.0,142.0,1,0,100.0,6000.0,6100.0,98.36,10.0,0.16,15693.69,257.27
+"Jul_07,_2025_Smartworks_Coworking_Spaces_Limited_RHP_2025","Jul 07, 2025 Smartworks Coworking Spaces Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jul_09,_2025_Anthem_Biosciences_Limited_RHP_2025","Jul 09, 2025 Anthem Biosciences Limited RHP",2025,,,,,,,,,,,,,,0,0,,33950.0,33950.0,100.0,221.0,0.65,134.31,0.4
+"Jul_10,_2025_INDOGULF_CROPSCIENCES_LIMITED_RHP_2025","Jul 10, 2025 INDOGULF CROPSCIENCES LIMITED RHP",2025,,,,,,,,,,,,,,0,0,10.0,10.0,20.0,50.0,,0.0,50.0,250.0
+"Jul_15,_2024_Sanstar_Limited_RHP_2024","Jul 15, 2024 Sanstar Limited RHP",2024,Pharmaceutical,,,,,,,,,,,0.0,127.0,1,0,90.0,90.0,180.0,50.0,,0.0,,0.0
+"Jul_17,_2025_Shanti_Gold_International_Limited_RHP_2025","Jul 17, 2025 Shanti Gold International Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jul_18,_2025_GNG_Electronics_Limited_RHP_2025","Jul 18, 2025 GNG Electronics Limited RHP",2025,,,,,,,,,,,,,,0,0,4000.0,0.2,4000.2,0.0,,0.0,50.0,1.25
+"Jul_20,_2023_Yatharth_Hospital_&_Trauma_Care_Services_Limited_RHP_2023","Jul 20, 2023 Yatharth Hospital & Trauma Care Services Limited RHP",2023,Pharmaceutical,2286.74,4009.37,5202.93,0.5084,631.82,,,2637.76,,,0.0,107.0,1,0,100.0,10.0,110.0,9.09,,0.0,,0.0
+"Jul_22,_2025_Laxmi_India_Finance_Limited_RHP_2025","Jul 22, 2025 Laxmi India Finance Limited RHP",2025,Pharmaceutical,27.0,26.0,25.0,-0.0377,,,,,1.5,,0.0,130.0,1,0,100.0,100.0,200.0,50.0,,0.0,4058.0,2029.0
+"Jul_23,_2025_Aditya_Infotech_Limited_RHP_2025","Jul 23, 2025 Aditya Infotech Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jul_25,_2025_Highway_Infrastructure_Limited_RHP_2025","Jul 25, 2025 Highway Infrastructure Limited RHP",2025,Pharmaceutical,4551.33,5734.54,4957.15,0.0436,51.0,,,587.48,1001.85,0.5864,0.0,153.0,1,0,0.2,100.0,100.2,99.8,50.0,49.9,0.3,0.3
+"Jul_25,_2025_M&B_Engineering_Limited_RHP_2025","Jul 25, 2025 M&B Engineering Limited RHP",2025,Pharmaceutical,8804.7,7950.6,9885.54,0.0596,3065.34,,,,,,0.0,124.0,1,0,10.0,10.0,20.0,50.0,181.96,909.8,181.96,909.8
+"Jul_25,_2025_National_Securities_Depository_Limited_RHP_2025","Jul 25, 2025 National Securities Depository Limited RHP",2025,,,,,,,,,,,,,,0,0,,0.2,0.2,100.0,4058.0,2029000.0,,0.0
+"Jul_29,_2024_Ceigall_India_Limited-RHP_2024","Jul 29, 2024 Ceigall India Limited-RHP",2024,Pharmaceutical,11337.88,20681.68,30293.52,0.6346,,,,10611.21,1.18,8992.5508,0.0,143.0,1,0,6842.52,6842.52,13685.04,50.0,,0.0,447.0,3.27
+"Jul_31,_2023_SBFC_Finance_Limited_RHP_2023","Jul 31, 2023 SBFC Finance Limited RHP",2023,Pharmaceutical,4631.66,4731.47,6541.52,0.1884,2021.0,,,,,,0.0,145.0,1,0,10.0,10.0,20.0,50.0,550.0,2750.0,50.0,250.0
+"Jun_12,_2025_Arisinfra_Solutions_Limited_RHP_2025","Jun 12, 2025 Arisinfra Solutions Limited RHP",2025,Pharmaceutical,7460.71,6968.42,5465.23,-0.1441,,,,3228.16,1421.45,2.271,,,0,0,,,,,,,,
+"Jun_14,_2024_Akme_Fintrade_India_Limited_RHP_2024","Jun 14, 2024 Akme Fintrade India Limited RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jun_16,_2025_Globe_Civil_Projects_Limited_RHP_2025","Jun 16, 2025 Globe Civil Projects Limited RHP",2025,Pharmaceutical,2333.45,3321.62,2546.57,0.0447,,49.08,,1379.68,776.69,1.7764,0.0,121.0,1,0,750.0,1.0,751.0,0.13,95.51,12.72,2536.1,337.7
+"Jun_19,_2024_Vraj_Iron_and_Steel_Limited-_RHP_2024","Jun 19, 2024 Vraj Iron and Steel Limited- RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jun_19,_2025_Kalpataru_Limited_RHP_2025","Jun 19, 2025 Kalpataru Limited RHP",2025,,,,,,,,,,,,,,0,0,,15900.0,15900.0,100.0,,0.0,4058.0,25.52
+"Jun_23,_2023_PKH_Ventures_Limited_RHP_2023","Jun 23, 2023 PKH Ventures Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Jun_27,_2024_Emcure_Pharmaceuticals_Limited_RHP_2024","Jun 27, 2024 Emcure Pharmaceuticals Limited RHP",2024,Pharmaceutical,58553.87,59858.11,66582.51,0.0664,,457.5,,20873.11,,,0.0,132.0,1,0,10.0,10.0,20.0,50.0,1000.8,5004.0,6000.0,30000.0
+"Jun_28,_2023_Senco_Gold_Limited_RHP_2023","Jun 28, 2023 Senco Gold Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Mar_16,_2024_SRM_Contractors_Limited_RHP_2024","Mar 16, 2024 SRM Contractors Limited RHP",2024,,26361.14,30029.08,23455.03,-0.0567,,,,4232.28,6316.07,0.6701,0.0,136.0,1,0,4000.0,1121.0,5121.0,21.89,4000.0,78.11,4000.0,78.11
+"Mar_22,_2024_Bharti_Hexacom_Limited_RHP_2024","Mar 22, 2024 Bharti Hexacom Limited RHP",2024,Technology,33.49,10.98,6.95,-0.5445,,43530.0,,,,,0.0,214.0,1,0,100000.0,100.0,100100.0,0.1,131.0,0.13,78.0,0.08
+"May_14,_2024_Awfis_Space_Solutions_Limited_RHP_2024","May 14, 2024 Awfis Space Solutions Limited RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"May_15,_2025_Belrise_Industries_Limited_RHP_2025","May 15, 2025 Belrise Industries Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"May_20,_2025_AEGIS_VOPAK_TERMINALS_LIMITED_RHP_2025","May 20, 2025 AEGIS VOPAK TERMINALS LIMITED RHP",2025,Pharmaceutical,5617.61,3754.19,4641.81,-0.091,2024.0,2420.66,1.196,24857.51,9446.63,2.6314,,,0,0,,,,,,,,
+"May_20,_2025_Borana_Weaves_Limited_RHP_2025","May 20, 2025 Borana Weaves Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"May_20,_2025_Prostarm_Info_Systems_Limited_RHP_2025","May 20, 2025 Prostarm Info Systems Limited RHP",2025,Pharmaceutical,23036.32,25787.04,26862.66,0.0799,5.44,,,6037.1900000000005,8593.42,0.7025,0.0,140.0,1,0,1000.0,1000.0,2000.0,50.0,0.3,0.01,1795.83,89.79
+"May_20,_2025_Schloss_Bangalore_Limited_RHP_2025","May 20, 2025 Schloss Bangalore Limited RHP",2025,,8600.58,11714.53,13005.73,0.2297,,2025.0,,39087.46,,,0.0,143.0,1,0,10.0,10.0,20.0,50.0,428.62,2143.1,33.0,165.0
+"May_23,_2025_Scoda_Tubes_Limited_RHP_2025","May 23, 2025 Scoda Tubes Limited RHP",2025,Pharmaceutical,3051.28,3998.61,3611.71,0.088,,442.65,,2021.6399999999999,,,0.0,110.0,1,0,1.0,2200.0,2201.0,99.95,550.0,24.99,,0.0
+"May_29,_2024_Kronox_Lab_Sciences_Limited_RHP_2024","May 29, 2024 Kronox Lab Sciences Limited RHP",2024,Pharmaceutical,,,,,,,,,,,,,0,0,676.86,200000.0,200676.86,99.66,,0.0,10.0,0.0
+"Nov_07,_2025_Physicswallah_Limited_RHP_2025","Nov 07, 2025 Physicswallah Limited RHP",2025,Pharmaceutical,28866.43,6351.96,8470.88,-0.4583,,,,,,,0.0,161.0,1,0,100.0,100.0,200.0,50.0,280.02,140.01,316.48,158.24
+"Nov_11,_2025_Excelsoft_Technologies_Limited_RHP_2025","Nov 11, 2025 Excelsoft Technologies Limited RHP",2025,Pharmaceutical,1982.97,2332.91,557.18,-0.4699,1.81,0.38,0.2099,378.16,3712.9,0.1019,0.0,144.0,1,0,10.0,10.0,20.0,50.0,1.0,5.0,617.66,3088.3
+"Nov_17,_2024_Enviro_Infra_Engineers_Limited-_RHP_2024","Nov 17, 2024 Enviro Infra Engineers Limited- RHP",2024,Pharmaceutical,,,,,,,,,,,,,0,0,10.0,10.0,20.0,50.0,19470.0,97350.0,18100.0,90500.0
+"Nov_25,_2024_Suraksha_Diagnostic_Limited-_RHP_2024","Nov 25, 2024 Suraksha Diagnostic Limited- RHP",2024,Pharmaceutical,1901.34,2187.09,607.32,-0.4348,,,,,1791.47,,0.0,156.0,1,0,,100.0,100.0,100.0,,0.0,10.0,10.0
+"Nov_27,_2025_Aequs_Limited_RHP_2025","Nov 27, 2025 Aequs Limited RHP",2025,,11.06,173.0,30.17,0.6516,,2025.0,,,7401.07,,0.0,155.0,1,0,10.0,10.0,20.0,50.0,1440.0,7200.0,73.0,365.0
+"Nov_28,_2025_Meesho_Limited_-RHP_2025","Nov 28, 2025 Meesho Limited -RHP",2025,Pharmaceutical,93899.03,43112.87,55775.38,-0.2293,,,,,21735.5,,0.0,152.0,1,0,100.0,100.0,200.0,50.0,10.0,5.0,13900.0,6950.0
+"Nov_28,_2025_Vidya_Wires_Limited_RHP_2025","Nov 28, 2025 Vidya Wires Limited RHP",2025,,,,,,,,,,,,,,0,0,,,,,,,,
+"Oct_01,_2024_Garuda_Construction_and_Engineering_Limited_RHP_2024","Oct 01, 2024 Garuda Construction and Engineering Limited RHP",2024,Pharmaceutical,16068.7,15417.83,1187.5,-0.7282,2024.0,341.0,0.1685,14.82,11900.64,0.0012,,,0,0,,,,,,,,
+"Oct_07,_2025_Rubicon_Research_Limited_RHP_2025","Oct 07, 2025 Rubicon Research Limited RHP",2025,Pharmaceutical,12842.72,3167.19,3524.94,-0.4761,,,,4957.78,4127.06,1.2013,0.0,167.0,1,0,1.0,1.0,2.0,50.0,4058.0,202900.0,4957.78,247889.0
+"Oct_09,_2025_Canara_Robeco_Asset_Management_Company_Limited_RHP_2025","Oct 09, 2025 Canara Robeco Asset Management Company Limited RHP",2025,Technology,3645.45,804.33,970.48,-0.484,,2.56,,,5052.93,,0.0,201.0,1,0,10.0,10.0,20.0,50.0,,0.0,,0.0
+"Oct_14,_2024_Waaree_Energies_Limited-_RHP_2024","Oct 14, 2024 Waaree Energies Limited- RHP",2024,,,,,,,,,,,,,,0,0,,,,,,,,
+"Oct_15,_2024_Deepak_Builders_and_Engineers_India_Limited_RHP_2024","Oct 15, 2024 Deepak Builders and Engineers India Limited RHP",2024,,5073.4,6034.27,1240.27,-0.5056,,3025.5,,1531.67,,,0.0,174.0,1,0,10.0,10.0,20.0,50.0,1119.56,5597.8,5694.4,28472.0
+"Oct_17,_2024_Godavari_Biorefineries_Limited_RHP_2024","Oct 17, 2024 Godavari Biorefineries Limited RHP",2024,,,,,,,,,,,,,,0,0,3250.0,0.2,3250.2,0.01,,0.0,,0.0
+"Oct_23,_2025_Orkla_India_Limited_RHP_2025","Oct 23, 2025 Orkla India Limited RHP",2025,,23947.1,5635.0,5970.0,-0.5007,,2024.0,,23.3,28798.5,0.0008,0.0,145.0,1,0,78.0,100.0,178.0,56.18,25000.0,14044.94,33.0,18.54
+"Oct_24,_2024_Afcons_Infrastructure_Limited_RHP_2024","Oct 24, 2024 Afcons Infrastructure Limited RHP",2024,Pharmaceutical,132674.95,31714.13,31543.6,-0.5124,909.62,,,33650.98,32630.02,1.0313,0.0,226.0,1,0,10.0,10.0,20.0,50.0,800.0,4000.0,16.0,80.0
+"Oct_29,_2024_Acme_Solar_Holdings_Limited_RHP_2024","Oct 29, 2024 Acme Solar Holdings Limited RHP",2024,Pharmaceutical,13192.5,3691.32,3096.4,-0.5155,,14448.09,,93199.14,19807.67,4.7052,0.0,160.0,1,0,29000.0,29000.0,58000.0,50.0,17950.0,30.95,22.0,0.04
+"Oct_29,_2025_Billionbrains_Garage_Ventures_Limited_RHP_2025","Oct 29, 2025 Billionbrains Garage Ventures Limited RHP",2025,Technology,8433.4,12185.98,10890.09,0.1364,,72.85,,,28863.28,,0.0,237.0,1,0,10600.0,200000.0,210600.0,94.97,10.0,0.0,4058.0,1.93
+"Oct_30,_2024_Sagility_India_Limited_RHP_2024","Oct 30, 2024 Sagility India Limited RHP",2024,Pharmaceutical,47535.57,11160.93,12233.28,-0.4927,,,,9439.119999999999,62029.87,0.1522,0.0,146.0,1,0,,10.0,10.0,100.0,,0.0,50.0,500.0
+"Oct_30,_2025_Lenskart_Solutions_Limited_RHP_2025","Oct 30, 2025 Lenskart Solutions Limited RHP",2025,Pharmaceutical,66525.17,15204.26,18944.55,-0.4664,,,,,58928.7,,0.0,40.0,1,0,21500.0,150.0,21650.0,0.69,24639.34,113.81,500000.0,2309.47
+"Sep_03,_2024_Tolins_Tyres_Limited_RHP_2024","Sep 03, 2024 Tolins Tyres Limited RHP",2024,Pharmaceutical,,,,,,,,,,,0.0,162.0,1,0,100.0,100.0,200.0,50.0,,0.0,,0.0
+"Sep_04,_2025_Dev_Accelerator_Limited_RHP_2025","Sep 04, 2025 Dev Accelerator Limited RHP",2025,Technology,699.11,1080.87,1588.75,0.5075,,,,1306.73,,,0.0,119.0,1,0,100.0,0.2,100.2,0.2,731.16,729.7,731.16,729.7
+"Sep_05,_2023_EMS_Limited_RHP_2023","Sep 05, 2023 EMS Limited RHP",2023,Pharmaceutical,685.52,768.06,957.8,0.182,,39.56,,4539.56,,,0.0,3.0,0,0,,,,,,,,
+"Sep_06,_2023_Samhi_Hotels_Limited_RHP_2023","Sep 06, 2023 Samhi Hotels Limited RHP",2023,Pharmaceutical,1695.8,3227.43,7385.7,1.0869,,1450.68,,26899.760000000002,,,0.0,130.0,1,0,100.0,100.0,200.0,50.0,12000.0,6000.0,216.0,108.0
+"Sep_11,_2023_Zaggle_Prepaid_Ocean_Services_Limited_RHP_2023","Sep 11, 2023 Zaggle Prepaid Ocean Services Limited RHP",2023,Pharmaceutical,2021.0,2022.0,2023.0,0.0005,2023.0,,,,,,0.0,107.0,1,0,100.0,100.0,200.0,50.0,0.2,0.1,0.18,0.09
+"Sep_11,_2024_P_N_Gadgil_Jewellers_Limited_RHP_2024","Sep 11, 2024 P N Gadgil Jewellers Limited RHP",2024,Pharmaceutical,25556.34,45075.19,61109.45,0.5463,,,,3964.96,,,0.0,134.0,1,0,10.0,10.0,20.0,50.0,77.0,385.0,3925.68,19628.4
+"Sep_13,_2023_JSW_Infrastructure_Limited_RHP_2023","Sep 13, 2023 JSW Infrastructure Limited RHP",2023,,,,,,,,,,,,,,0,0,,28000.0,28000.0,100.0,15.0,0.05,102.0,0.36
+"Sep_13,_2023_Sai_Silk_Kalamandir_Limited_RHP_2023","Sep 13, 2023 Sai Silk Kalamandir Limited RHP",2023,Pharmaceutical,6772.48,11293.23,13514.69,0.4126,,,,3454.98,,,0.0,121.0,1,0,100.0,100.0,200.0,50.0,10.0,5.0,431.0,215.5
+"Sep_20,_2023_Updater_Services_Limited_RHP_2023","Sep 20, 2023 Updater Services Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
+"Sep_22,_2023_Valiant_Laboratories_Limited_RHP_2023","Sep 22, 2023 Valiant Laboratories Limited RHP",2023,Pharmaceutical,823.79,2091.44,3339.1,1.0133,,1.41,,,,,0.0,129.0,1,0,,,,,,,,
+"Sep_23,_2024_Diffusion_Engineers_Limited_RHP_2024","Sep 23, 2024 Diffusion Engineers Limited RHP",2024,Pharmaceutical,2045.89,2548.76,2781.44,0.166,,0.34,,344.35,,,2.0,153.0,1,0,1000.0,126.02,1126.02,11.19,126.02,11.19,2781.44,247.02
+"Sep_27,_2023_Plaza_Wires_Limited_RHP_2023","Sep 27, 2023 Plaza Wires Limited RHP",2023,,,,,,,,,,,,,,0,0,,,,,,,,
